@@ -7,3 +7,8 @@ I'm learning Git and version control to track my work.
 - Understand how commits work
 - Learn branching and merging
 - Push my work to GitHub
+
+## What I Have Learned
+- Git tracks changes to files.
+- Commits save snapshots of my work.
+- Branches allow independent development.
