@@ -12,3 +12,8 @@ I'm learning Git to build secure and responsible AI applications and intelligent
 - Git tracks changes to files.
 - Commits save snapshots of my work.
 - Branches allow independent development.
+
+## Remote Repository
+- GitHub hosts my remote repository.
+- Git push uploads local commits.
+- Git pull retrieves and integrates remote changes.
