@@ -1,6 +1,6 @@
 # My Learning Log
 
-## About This Project
+# About This Project
 I'm learning Git to build secure and responsible AI applications and intelligent agents.
 
 ## Goals
