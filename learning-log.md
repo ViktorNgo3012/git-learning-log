@@ -1,7 +1,7 @@
 # My Learning Log
 
 ## About This Project
-I'm learning Git to develop secure and responsible AI systems.
+I'm learning Git to build secure and responsible AI applications and intelligent agents.
 
 ## Goals
 - Understand how commits work
