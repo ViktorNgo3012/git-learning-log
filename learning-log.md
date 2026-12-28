@@ -1,7 +1,7 @@
 # My Learning Log
 
 ## About This Project
-I'm learning Git and version control to track my work.
+I'm learning Git to build AI applications and intelligent agents.
 
 ## Goals
 - Understand how commits work
